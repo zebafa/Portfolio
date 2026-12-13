@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeba Fatima</title>
+<meta name="claude:search" content="Personal portfolio of Zeba Fatima, a SQL and Oracle APEX developer from Hyderabad. Lists skills, her Oracle APEX internship, data and machine learning projects with GitHub links, education, and contact details. Plain single-page developer resume site with light and dark themes.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: one narrow column, a SQL query as the opening statement, hairline-separated sections below. */
+:root{
+  --bg:#F4F6F8; --surface:#FFFFFF; --fg:#14212B; --muted:#55646F; --line:#D5DCE2;
+  --accent:#0B6E8E; --accent-fg:#FFFFFF;
+  --code-bg:#0F1B24; --code-fg:#DCE8F0; --code-kw:#6CC3E0; --code-str:#E6B673; --code-dim:#7F93A1;
+  --font-display:"Space Grotesk",system-ui,sans-serif;
+  --font-body:"Inter",system-ui,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0C1319; --surface:#121C24; --fg:#E5ECF1; --muted:#93A3AF; --line:#25333E;
+    --accent:#58B6D6; --accent-fg:#0C1319; --code-bg:#0A1016; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0C1319; --surface:#121C24; --fg:#E5ECF1; --muted:#93A3AF; --line:#25333E;
+  --accent:#58B6D6; --accent-fg:#0C1319; --code-bg:#0A1016; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:16px;line-height:1.6;
+  padding-block:0 4rem;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:900px;margin-inline:auto}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+h1,h2,h3{font-family:var(--font-display);text-wrap:balance;margin:0;line-height:1.15}
+.top{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;justify-content:space-between;align-items:center;padding-block:1.5rem}
+.brand{font-family:var(--font-display);font-weight:600;font-size:1.05rem;color:var(--fg);text-decoration:none}
+.nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;font-size:.9rem}
+.nav a{color:var(--muted);text-decoration:none}
+.nav a:hover{color:var(--accent)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:2rem;padding-block:2.5rem 3rem}
+.hero h1{font-size:clamp(2.4rem,7vw,3.9rem);font-weight:700;letter-spacing:-.02em}
+.role{font-family:var(--font-mono);font-size:.95rem;color:var(--accent);margin:0 0 1rem}
+.lede{max-width:60ch;color:var(--muted);font-size:1.05rem;margin:1.25rem 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{display:inline-block;padding:.6rem 1.1rem;border-radius:6px;font-weight:500;font-size:.95rem;text-decoration:none;border:1px solid var(--line);color:var(--fg);background:var(--surface)}
+.btn.primary{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.btn:hover{border-color:var(--accent)}
+.query{background:var(--code-bg);color:var(--code-fg);border-radius:8px;padding:1.1rem 1.25rem;font-family:var(--font-mono);font-size:.85rem;line-height:1.7;min-width:0}
+.query pre{margin:0;overflow-x:auto;white-space:pre}
+.kw{color:var(--code-kw)} .st{color:var(--code-str)} .dim{color:var(--code-dim)}
+.result{margin-top:.9rem;border-top:1px solid #25333E;padding-top:.8rem;overflow-x:auto}
+.result table{border-collapse:collapse;min-width:100%;font-size:.8rem}
+.result th{color:var(--code-dim);font-weight:500;text-align:left;padding:.15rem 1.25rem .15rem 0;white-space:nowrap}
+.result td{padding:.15rem 1.25rem .15rem 0;white-space:nowrap}
+section{border-top:1px solid var(--line);padding-block:2.5rem}
+.label{font-family:var(--font-mono);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 1.25rem}
+h2{font-size:1.6rem;font-weight:600;margin-bottom:1.25rem}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.5rem 2rem}
+.skills h3{font-size:.95rem;font-weight:600;margin-bottom:.5rem}
+.skills p{margin:0;color:var(--muted);font-size:.95rem}
+.job-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1rem;align-items:baseline}
+.job-head h3{font-size:1.2rem;font-weight:600}
+.when{font-family:var(--font-mono);font-size:.85rem;color:var(--muted)}
+.stack{font-family:var(--font-mono);font-size:.85rem;color:var(--accent);margin:.25rem 0 .75rem}
+ul{padding-left:1.15rem;margin:.5rem 0 0}
+li{margin:.4rem 0}
+li::marker{color:var(--accent)}
+.proj{display:grid;grid-template-columns:minmax(0,1fr);gap:.25rem;padding-block:1.5rem;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.proj h3{font-size:1.15rem;font-weight:600;display:flex;flex-wrap:wrap;gap:.25rem 1rem;align-items:baseline}
+.proj h3 a{font-family:var(--font-body);font-size:.85rem;font-weight:500}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2rem}
+.two h3{font-size:1.05rem;font-weight:600}
+.two p{margin:.35rem 0 0;color:var(--muted)}
+.contact-row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;margin:.5rem 0}
+.contact-row .k{font-family:var(--font-mono);font-size:.8rem;color:var(--muted);min-width:4.5rem}
+.contact-row .v{user-select:all;word-break:break-all}
+.copy{font:inherit;font-size:.8rem;padding:.2rem .65rem;border-radius:5px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer}
+.copy:hover{border-color:var(--accent)}
+footer{border-top:1px solid var(--line);padding-top:1.25rem;font-size:.85rem;color:var(--muted)}
+@media (min-width:800px){.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#top">Zeba Fatima</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="top">
+    <div>
+      <p class="role">SQL Developer / Oracle APEX Developer</p>
+      <h1>Zeba Fatima</h1>
+      <p class="lede">Computer Science graduate (B.E. 2026, CGPA 9.15) building Oracle APEX applications with SQL and PL/SQL. Currently an Associate Software Engineer Intern on an EHS application, based in Hyderabad and open to roles in the UAE and Saudi Arabia.</p>
+      <div class="cta">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn" href="https://github.com/zebafa?tab=repositories">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/zeba-fatima-5657142a7">LinkedIn</a>
+      </div>
+    </div>
+    <div class="query" aria-label="A SQL query describing Zeba's profile">
+<pre><span class="kw">SELECT</span> name, role, city
+<span class="kw">FROM</span>   developers
+<span class="kw">WHERE</span>  skills <span class="kw">LIKE</span> <span class="st">'%PL/SQL%'</span>
+  <span class="kw">AND</span>  skills <span class="kw">LIKE</span> <span class="st">'%Oracle APEX%'</span>
+  <span class="kw">AND</span>  relocate <span class="kw">IN</span> (<span class="st">'UAE'</span>, <span class="st">'Saudi Arabia'</span>);</pre>
+      <div class="result">
+        <table>
+          <tr><th>NAME</th><th>ROLE</th><th>CITY</th></tr>
+          <tr><td>Zeba Fatima</td><td>SQL / APEX Developer</td><td>Hyderabad</td></tr>
+        </table>
+        <div class="dim" style="margin-top:.5rem;font-size:.78rem">1 row selected.</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="skills">
+    <p class="label">Skills</p>
+    <div class="skills">
+      <div><h3>Databases and languages</h3><p>Oracle Database, SQL, PL/SQL, MySQL, MongoDB, Python, JavaScript, HTML/CSS</p></div>
+      <div><h3>Oracle APEX</h3><p>Interactive Reports, Dynamic Actions, Validations, page and database logic, debugging, functional testing</p></div>
+      <div><h3>SQL and data modeling</h3><p>CTEs, joins, window functions, star schema design, data integrity checks</p></div>
+      <div><h3>BI and warehousing</h3><p>Databricks SQL, Power BI, Excel</p></div>
+      <div><h3>Tools</h3><p>Git, GitHub, Docker, VS Code, Jupyter Notebook</p></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <p class="label">Experience</p>
+    <div class="job-head">
+      <h3>Associate Software Engineer Intern</h3>
+      <span class="when">August 2026 – Present</span>
+    </div>
+    <p class="stack">Oracle APEX · SQL · PL/SQL · EHS (Environment, Health &amp; Safety) application</p>
+    <ul>
+      <li>Develop and maintain Oracle APEX pages and interactive reports using SQL and PL/SQL for Chemical, SDS, Container, and Label Management workflows.</li>
+      <li>Implement validations, dynamic actions, and PL/SQL database logic to enforce data accuracy and reduce invalid entries across EHS modules.</li>
+      <li>Troubleshoot application and database issues and run functional testing, resolving defects to keep module workflows stable for end users.</li>
+      <li>Deliver enhancements to existing modules by modifying pages and database logic to meet business requirements, improving usability and data handling.</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <p class="label">Projects</p>
+    <div class="proj">
+      <h3>Quiz Master Application <a href="https://github.com/zebafa/quiz-application">GitHub</a></h3>
+      <div class="stack">Flask · Python · PL/SQL</div>
+      <ul>
+        <li>Web quiz platform with 3 difficulty levels, configurable timers, user authentication, and automated score calculation.</li>
+        <li>PL/SQL relational schema for quizzes, questions, timed responses, and performance records, with real-time result generation that reduces manual grading.</li>
+      </ul>
+    </div>
+    <div class="proj">
+      <h3>Swiggy Business Analytics <a href="https://github.com/zebafa/swiggy-business_analytics">GitHub</a></h3>
+      <div class="stack">Databricks SQL · Python · Power BI · Excel</div>
+      <ul>
+        <li>Star-schema warehouse with 20+ SQL queries (CTEs, joins, window functions) over 100,000+ transactions, analyzing coupons, delivery performance, and retention.</li>
+        <li>Orphan-record integrity checks and Power BI dashboards for business stakeholders.</li>
+      </ul>
+    </div>
+    <div class="proj">
+      <h3>DDoS Attack Detection System <a href="https://github.com/Eng-Proj-Col/ML-DDoS-Attack-Detection">GitHub</a></h3>
+      <div class="stack">Python · Flask · Machine Learning</div>
+      <ul>
+        <li>Real-time detection pipeline on 104,000+ traffic records (CICDDoS2019-SDN), benchmarking 5 algorithms.</li>
+        <li>Flask app for live prediction and monitoring; the Random Forest model reached 99.39% accuracy with sub-5ms latency.</li>
+      </ul>
+    </div>
+    <div class="proj">
+      <h3>Spotify User Behavior Segmentation</h3>
+      <div class="stack">Python · Scikit-learn · K-Means · GMM · Pandas</div>
+      <ul>
+        <li>Clustered 108,000 users into 4 listener personas, engineering 7 features from 26 raw signals and benchmarking 40 model configurations.</li>
+      </ul>
+    </div>
+    <div class="proj">
+      <h3>Fashion Image Classifier <a href="https://github.com/zebafa/fashion-mnist-classification-end-to-end-project">GitHub</a></h3>
+      <div class="stack">TensorFlow · CNN · Streamlit · Docker</div>
+      <ul>
+        <li>CNN classifying 70,000 images across 10 clothing categories at over 90% test accuracy, with a Streamlit interface and a Docker container for portable deployment.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <p class="label">Education and certifications</p>
+    <div class="two">
+      <div>
+        <h3>Bachelor of Engineering, Computer Science Engineering</h3>
+        <p>Osmania University · 2022 – 2026 · CGPA 9.15</p>
+      </div>
+      <div>
+        <h3>Certifications</h3>
+        <p>IBM Data Analytics, IBM (2025)<br>Computer Networks and Internet Protocols, NPTEL, IIT Kharagpur (2025)<br>Supervised Machine Learning, Scaler (2024)<br>Operating Systems, Scaler (2024)</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <p class="label">Contact</p>
+    <h2>Open to SQL and Oracle APEX roles in the UAE and Saudi Arabia</h2>
+    <div class="contact-row"><span class="k">Email</span><span class="v" id="email-v">zeba08.tech@gmail.com</span><button class="copy" type="button" data-copy="email-v">Copy</button></div>
+    <div class="contact-row"><span class="k">Phone</span><span class="v" id="phone-v">+91 8008881217</span><button class="copy" type="button" data-copy="phone-v">Copy</button></div>
+    <div class="contact-row"><span class="k">Location</span><span class="v">Hyderabad, Telangana, India</span></div>
+    <div class="contact-row"><span class="k">Profiles</span><span><a href="https://www.linkedin.com/in/zeba-fatima-5657142a7">LinkedIn</a> · <a href="https://github.com/zebafa?tab=repositories">GitHub</a></span></div>
+  </section>
+
+  <footer>Zeba Fatima · Hyderabad, India</footer>
+</div>
+
+<script>
+document.querySelectorAll('.copy').forEach(function(b){
+  b.addEventListener('click',function(){
+    var el=document.getElementById(b.dataset.copy), text=el.textContent.trim();
+    function select(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected';}
+    try{
+      navigator.clipboard.writeText(text).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},select);
+    }catch(e){select();}
+  });
+});
+</script>
+</body>
+</html>
